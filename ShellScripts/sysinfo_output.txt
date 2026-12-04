@@ -1,0 +1,16 @@
+============================================================
+Name: Parneet Tyagi | Roll No: 2601730105 | Date: Fri Dec  4 19:44:39 IST 2026
+============================================================
+CPU: Apple M5 | Cores: 10
+
+Memory:
+Total Memory: 16.0G
+Approx Used Memory: 11.7G
+
+Top 3 Processes by CPU Usage:
+  PID COMM              %CPU %MEM
+ 1379 /System/Library/  17.4  0.2
+  408 /System/Library/   5.4  0.5
+  949 /usr/libexec/tru   4.2  0.1
+============================================================
+Report generated successfully.
