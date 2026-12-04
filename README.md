@@ -20,3 +20,9 @@ Beginner Developer Ecosystem Portfolio by **Parneet Tyagi** (Roll No: `260173010
 - Backup script verification: `Screenshots/backup_demo.png`
 - GitHub profile: `Screenshots/github_profile.png`
 - LinkedIn profile: `Screenshots/linkedin_profile.png`
+
+### Screenshot Previews
+
+![Backup Demo](Screenshots/backup_demo.png)
+![GitHub Profile](Screenshots/github_profile.png)
+![LinkedIn Profile](Screenshots/linkedin_profile.png)
