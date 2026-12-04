@@ -1,0 +1,100 @@
+=== ls -la ~ ===
+total 152
+drwxr-x---+ 36 parneettyagi  staff   1152  4 Dec 19:10 .
+drwxr-xr-x   5 root          admin    160 14 Sep 18:13 ..
+drwxr-xr-x@ 10 parneettyagi  staff    320 17 Sep 09:22 .arduinoIDE
+-rw-------   1 parneettyagi  staff   1474 22 Nov 18:02 .bash_history
+drwxr-xr-x@  3 parneettyagi  staff     96 27 Nov 11:21 .cache
+-r--------   1 parneettyagi  staff      7 14 Sep 18:13 .CFUserTextEncoding
+drwxr-xr-x@  5 parneettyagi  staff    160 22 Nov 12:58 .config
+drwx------@ 10 parneettyagi  staff    320 27 Nov 11:48 .copilot
+-rw-r--r--@  1 parneettyagi  staff  22532  3 Dec 11:55 .DS_Store
+-rw-r--r--   1 parneettyagi  staff     90 29 Nov 09:39 .gitconfig
+drwxr-xr-x   3 parneettyagi  staff     96 27 Nov 11:52 .idlerc
+-rw-------   1 parneettyagi  staff     20 22 Nov 13:02 .lesshst
+drwxr-xr-x@  5 parneettyagi  staff    160 27 Nov 15:25 .local
+drwxr-xr-x@  3 parneettyagi  staff     96  2 Dec 13:16 .matplotlib
+-rw-r--r--@  1 parneettyagi  staff     26 25 Sep 11:30 .profile
+drwx------+ 99 parneettyagi  staff   3168  3 Dec 11:58 .Trash
+drwxr-xr-x@  6 parneettyagi  staff    192  9 Oct 15:29 .vscode
+drwxr-xr-x@  3 parneettyagi  staff     96 17 Sep 19:32 .vscode-shared
+-rw-r--r--   1 parneettyagi  staff    332 27 Nov 11:52 .zprofile
+-rw-r--r--   1 parneettyagi  staff    166 27 Nov 11:51 .zprofile.pysave
+-rw-------   1 parneettyagi  staff  18776  4 Dec 14:02 .zsh_history
+drwx------  20 parneettyagi  staff    640  4 Dec 19:10 .zsh_sessions
+-rw-r--r--@  1 parneettyagi  staff     26 25 Sep 11:30 .zshrc
+drwx------@  4 parneettyagi  staff    128  2 Nov 16:45 Applications
+drwxr-xr-x   3 parneettyagi  staff     96 17 Nov 10:40 cse103_lab
+drwx------@ 25 parneettyagi  staff    800  4 Dec 19:40 Desktop
+drwxr-xr-x   7 parneettyagi  staff    224 29 Nov 20:36 developer-portfolio
+drwxr-xr-x  10 parneettyagi  staff    320  4 Dec 19:16 DeveloperPortfolio
+drwx------@ 12 parneettyagi  staff    384 21 Nov 14:00 Documents
+drwx------@  5 parneettyagi  staff    160  3 Dec 11:58 Downloads
+drwxr-xr-x   4 parneettyagi  staff    128 13 Nov 10:11 Java script
+drwx------@ 86 parneettyagi  staff   2752  6 Oct 05:49 Library
+drwx------   4 parneettyagi  staff    128 20 Sep 20:58 Movies
+drwx------+  4 parneettyagi  staff    128 14 Sep 19:27 Music
+drwx------@  6 parneettyagi  staff    192 15 Nov 16:27 Pictures
+drwxr-xr-x+  5 parneettyagi  staff    160 11 Oct 13:31 Public
+
+=== ps aux | head -10 ===
+USER               PID  %CPU %MEM      VSZ    RSS   TT  STAT STARTED      TIME COMMAND
+_locationd         383   3.7  0.1 435306656  20864   ??  Us    6:38PM   0:05.01 /usr/libexec/locationd
+parneettyagi       763   3.2  0.3 435406176  51200   ??  S     6:38PM   0:29.43 /usr/libexec/duetexpertd
+parneettyagi      1271   2.8  0.6 436066256  98640   ??  S     7:22PM   0:39.46 /Applications/UTM.app/Contents/MacOS/UTM
+parneettyagi      1292   2.8  7.4 444541280 1242448   ??  S     7:29PM   4:41.28 /Applications/UTM.app/Contents/XPCServices/QEMUHelper.xpc/Contents/MacOS/QEMULauncher.app/Contents/MacOS/QEMULauncher /Applications/UTM.app/Contents/Frameworks/qemu-aarch64-softmmu.framework/Versions/A/qemu-aarch64-softmmu -L /Users/parneettyagi/Library/Containers/com.utmapp.UTM/Data/Library/Caches/qemu -S -spice unix=on,addr=3FCFFCFA-9A33-492A-AD12-CE6868AA5CEA.spice,disable-ticketing=on,image-compression=off,playback-compression=off,streaming-video=off,gl=off -chardev spiceport,name=org.qemu.monitor.qmp.0,id=org.qemu.monitor.qmp -mon chardev=org.qemu.monitor.qmp,mode=control -nodefaults -vga none -device virtio-net-pci,mac=D6:F5:1E:FC:6D:78,netdev=net0 -netdev vmnet-shared,id=net0 -device virtio-gpu-pci -cpu host -smp cpus=4,sockets=1,cores=4,threads=1 -machine virt -accel hvf -drive if=pflash,format=raw,unit=0,file.filename=/Users/parneettyagi/Library/Containers/com.utmapp.UTM/Data/Library/Caches/qemu/edk2-aarch64-code.fd,file.locking=off,readonly=on -drive if=pflash,unit=1,file.filename=/Users/parneettyagi/Library/Containers/com.utmapp.UTM/Data/Documents/Linux Ubuntu.utm/Data/efi_vars.fd -m 8192 -audiodev spice,id=audio0 -device intel-hda -device hda-duplex,audiodev=audio0 -device nec-usb-xhci,id=usb-bus -device usb-tablet,bus=usb-bus.0 -device usb-mouse,bus=usb-bus.0 -device usb-kbd,bus=usb-bus.0 -device qemu-xhci,id=usb-controller-0 -chardev spicevmc,name=usbredir,id=usbredirchardev0 -device usb-redir,chardev=usbredirchardev0,id=usbredirdev0,bus=usb-controller-0.0 -chardev spicevmc,name=usbredir,id=usbredirchardev1 -device usb-redir,chardev=usbredirchardev1,id=usbredirdev1,bus=usb-controller-0.0 -chardev spicevmc,name=usbredir,id=usbredirchardev2 -device usb-redir,chardev=usbredirchardev2,id=usbredirdev2,bus=usb-controller-0.0 -device usb-storage,drive=drive065DF66C-850B-4EA3-B83D-E8CF38303B5E,removable=true,bootindex=0,bus=usb-bus.0 -drive if=none,media=cdrom,id=drive065DF66C-850B-4EA3-B83D-E8CF38303B5E,file.filename=/Users/parneettyagi/.Trash/ubuntu-26.04.1-desktop-arm64-2.iso,file.locking=off,readonly=on -device virtio-blk-pci,drive=drive26B854F7-D4CE-485A-B4F0-86793E99C6A0,serial=26B854F7D4CE485AB4F0,bootindex=1 -drive if=none,media=cdrom,id=drive26B854F7-D4CE-485A-B4F0-86793E99C6A0,file.filename=/Users/parneettyagi/Library/Containers/com.utmapp.UTM/Data/Documents/Linux Ubuntu.utm/Data/26B854F7-D4CE-485A-B4F0-86793E99C6A0.qcow2,file.locking=off,readonly=on -device virtio-serial -device virtserialport,chardev=org.qemu.guest_agent,name=org.qemu.guest_agent.0 -chardev spiceport,name=org.qemu.guest_agent.0,id=org.qemu.guest_agent -device virtserialport,chardev=vdagent,name=com.redhat.spice.0 -chardev spicevmc,id=vdagent,debug=0,name=vdagent -name Linux Ubuntu -uuid 3FCFFCFA-9A33-492A-AD12-CE6868AA5CEA -device virtio-rng-pci
+root               445   2.3  0.1 435297520  20576   ??  Ss    6:38PM   0:12.53 /usr/libexec/airportd
+_windowserver      408   2.2  0.5 437567360  85056   ??  Ss    6:38PM   5:11.34 /System/Library/PrivateFrameworks/SkyLight.framework/Resources/WindowServer -daemon
+parneettyagi      1091   1.5  0.4 440149136  61168   ??  Ss    7:06PM   0:14.21 /System/Volumes/Preboot/Cryptexes/App/System/Library/StagedFrameworks/Safari/WebKit.framework/Versions/A/XPCServices/com.apple.WebKit.Networking.xpc/Contents/MacOS/com.apple.WebKit.Networking
+parneettyagi      1116   1.2 11.5 510474496 1923824   ??  Ss    7:08PM   3:29.63 /System/Volumes/Preboot/Cryptexes/App/System/Library/StagedFrameworks/Safari/WebKit.framework/Versions/A/XPCServices/com.apple.WebKit.WebContent.xpc/Contents/MacOS/com.apple.WebKit.WebContent
+_driverkit         602   0.9  0.2 435297840  36784   ??  Ss    6:38PM   0:13.13 /System/Library/DriverExtensions/AppleCentauriAlpha.dext/AppleCentauriAlpha com.apple.driver.AppleCentauriAlpha 0x10000104b com.apple.driver.AppleCentauriAlpha
+
+=== df -h ===
+Filesystem                            Size    Used   Avail Capacity iused ifree %iused  Mounted on
+/dev/disk3s1s1                       460Gi    12Gi   373Gi     4%    459k  3.9G    0%   /
+devfs                                201Ki   201Ki     0Bi   100%     696     0  100%   /dev
+/dev/disk3s6                         460Gi    20Ki   373Gi     1%       0  3.9G    0%   /System/Volumes/VM
+/dev/disk3s2                         460Gi   7.5Gi   373Gi     2%     905  3.9G    0%   /System/Volumes/Preboot
+/dev/disk3s4                         460Gi   3.8Mi   373Gi     1%      34  3.9G    0%   /System/Volumes/Update
+/dev/disk1s2                         550Mi   6.0Mi   532Mi     2%       1  5.4M    0%   /System/Volumes/xarts
+/dev/disk1s1                         550Mi   5.9Mi   532Mi     2%      56  5.4M    0%   /System/Volumes/iSCPreboot
+/dev/disk1s3                         550Mi   1.7Mi   532Mi     1%     106  5.4M    0%   /System/Volumes/Hardware
+/dev/disk3s5                         460Gi    66Gi   373Gi    16%    579k  3.9G    0%   /System/Volumes/Data
+map auto_home                          0Bi     0Bi     0Bi   100%       0     0     -   /System/Volumes/Data/home
+/Applications/Flipkart.app/Wrapper   460Gi    66Gi   374Gi    16%    578k  3.9G    0%   /private/var/folders/c7/thb02zd52bz84smhzgvp15j80000gn/X/7D84B462-80E1-5904-A669-CF372627D5D3
+
+=== free -h (Ubuntu VM reference: Mem total 7.7Gi, used 2.4Gi, available 5.3Gi) ===
+Mach Virtual Memory Statistics: (page size of 16384 bytes)
+Pages free:                                     4681.
+Pages active:                                 231177.
+Pages inactive:                               234159.
+Pages speculative:                               291.
+Pages throttled:                                   0.
+Pages wired down:                             126341.
+Pages purgeable:                               16979.
+"Translation faults":                       11266604.
+Pages copy-on-write:                          262681.
+Pages zero filled:                           9462538.
+Pages reactivated:                            825548.
+Pages purged:                                 424498.
+File-backed pages:                            159803.
+Anonymous pages:                              305824.
+Pages stored in compressor:                   696038.
+Pages occupied by compressor:                 408860.
+Decompressions:                               353184.
+Compressions:                                1170856.
+Pageins:                                      814770.
+Pageouts:                                       2804.
+Swapins:                                           0.
+Swapouts:                                          0.
+Pages tagged:                                  68680.
+Pages tagged resident:                         50122.
+Pages tagged compressed:                       18558.
+Pages tag-storage:                             32768.
+Pages tag-storage holding tags:                 2576.
+Pages tag-storage free:                          220.
+Pages tag-storage non-tag pageable:            29899.
+Pages tag-storage non-tag wired:                  73.
+Bytes of compressed tags:                    2641344.
+Tagged compressions:                           51814.
+Tagged decompressions:                         29748.
